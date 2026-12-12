@@ -91,7 +91,7 @@ volcarona = Pokemon(
 
 # ==========================================
 # SECTION 3: METHOD CALLS
-# ==========================================
+# ===========================================
 
 # The syntax is object.method().
 # Python automatically passes the object as self.
