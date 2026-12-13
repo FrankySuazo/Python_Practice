@@ -4,7 +4,7 @@ ravenclaw = 0
 hufflepuff = 0
 slytherin = 0
 
-#Asking the first question
+#Asking the first question .
 print("Q1) Do you like Dawn or Dusk?")
 print("1) Dawn")
 print("2) Dusk")
