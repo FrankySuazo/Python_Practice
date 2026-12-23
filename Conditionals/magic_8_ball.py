@@ -4,7 +4,7 @@ import random
 # Ask the user to enter a question and store it in a variable.
 question = input("Ask the Magic 8 Ball a question: ")
 
-# Create a list containing all possible Magic 8 Ball responses.
+# Create a list containing all possible Magic 8 Ball responses..
 responses = [
     "Yes, definitely.",
     "It is certain.",
